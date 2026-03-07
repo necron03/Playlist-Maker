@@ -156,8 +156,8 @@
 
         <TextView
             android:id="@+id/album_value"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_width="232dp"
+            android:layout_height="38dp"
             android:textColor="@color/text_primary"
             app:layout_constraintBottom_toBottomOf="@+id/album_label"
             app:layout_constraintEnd_toStartOf="@+id/right_guideline"
